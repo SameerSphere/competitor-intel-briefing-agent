@@ -12,6 +12,17 @@ by an LLM — so an ecommerce team always knows what their competitors are doing
 This can be configured for any set of competitor URLs and delivered to any email
 list via Gmail or Mailchimp.
 
+## The workflow (built in n8n)
+
+![Competitor Intelligence Briefing Agent workflow in n8n](docs/n8n-workflow.png)
+
+*A weekly trigger runs the intelligence pipeline (scrape → news → AI briefing), then
+emails the report via Gmail and logs the run to Google Sheets.*
+
+## The output (weekly briefing email)
+
+![Sample weekly briefing email](docs/sample-briefing.png)
+
 ---
 
 ## How it works
