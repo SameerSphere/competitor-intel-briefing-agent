@@ -1,0 +1,15 @@
+# Secrets & credentials — NEVER commit
+.env
+.env.local
+*-credentials.json
+*service-account*.json
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Generated output (briefings, scraped data, news)
+output/
+
+# OS
+.DS_Store

@@ -1,0 +1,24 @@
+{
+  "name": "competitor-intel-briefing-agent",
+  "version": "0.1.0",
+  "description": "Automated competitor intelligence agent: scrapes competitor product pages, enriches with recent news, and writes a weekly narrative briefing email with AI. Orchestrated with n8n.",
+  "type": "module",
+  "scripts": {
+    "scrape": "node scripts/scrape.js",
+    "news": "node scripts/news.js",
+    "brief": "node scripts/brief.js",
+    "run": "node scripts/run.js",
+    "run:offline": "node scripts/run.js --offline",
+    "build:n8n": "node scripts/build-n8n-workflow.js"
+  },
+  "keywords": [
+    "competitor-intelligence",
+    "ecommerce",
+    "n8n",
+    "groq",
+    "newsapi",
+    "web-scraping",
+    "reporting"
+  ],
+  "license": "MIT"
+}

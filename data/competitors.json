@@ -1,0 +1,17 @@
+[
+  {
+    "name": "OpenCart Demo Store",
+    "url": "https://demo.opencart.com/",
+    "offline_sample": "opencart.html"
+  },
+  {
+    "name": "Magento Luma Demo",
+    "url": "https://magento2-demo.magebit.com/",
+    "offline_sample": "magento.html"
+  },
+  {
+    "name": "Acme Gadgets",
+    "url": "https://example-store.test/acme",
+    "offline_sample": "acme.html"
+  }
+]
